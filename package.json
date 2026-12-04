@@ -1,0 +1,15 @@
+{
+  "name": "agent-interview-bank",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent / LLM 面试题库：一题一文件，可检索、可复习、可组卷",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

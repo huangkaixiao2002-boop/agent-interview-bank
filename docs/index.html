@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agent 面试题库</title>
+<link rel="stylesheet" href="./style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <header class="brand">
+      <h1>Agent 面试题库</h1>
+      <p class="sub" id="statLine">加载中…</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-mode="browse">题库</button>
+      <button class="tab" data-mode="review">复习</button>
+      <button class="tab" data-mode="exam">组卷</button>
+    </nav>
+
+    <section class="filters" id="filters">
+      <div class="filter-group">
+        <h2>维度</h2>
+        <div class="chips" id="dimChips"></div>
+      </div>
+      <div class="filter-group">
+        <h2>职级</h2>
+        <div class="chips" id="levelChips"></div>
+      </div>
+      <div class="filter-group">
+        <h2>题型</h2>
+        <div class="chips" id="typeChips"></div>
+      </div>
+      <div class="filter-group">
+        <h2>标签</h2>
+        <div class="chips tags" id="tagChips"></div>
+      </div>
+      <button class="btn ghost small" id="clearFilters">清除筛选</button>
+    </section>
+
+    <section class="review-box" id="reviewBox">
+      <div class="row">
+        <span>待复习</span><strong id="dueCount">0</strong>
+      </div>
+      <button class="btn primary block" id="startReview">开始复习</button>
+      <div class="row small muted">
+        <span>新题</span><span id="newCount">0</span>
+      </div>
+      <hr />
+      <button class="btn ghost small block" id="exportProgress">导出复习进度</button>
+      <button class="btn ghost small block" id="importProgress">导入复习进度</button>
+      <input type="file" id="importFile" accept="application/json" hidden />
+    </section>
+  </aside>
+
+  <main class="main">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜索题干 / 答案 / 标签…" />
+      <div class="spacer"></div>
+      <span class="muted" id="resultCount"></span>
+    </div>
+
+    <div id="view"></div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
