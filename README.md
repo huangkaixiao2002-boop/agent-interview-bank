@@ -6,6 +6,18 @@
 
 ## 怎么加题
 
+**方式一：脚本生成模板（推荐）**
+
+```bash
+npm run new                                                    # 交互式
+node scripts/new.mjs --dim rag --level 中级 --type 场景题 \
+  --difficulty 3 --tags "切分,召回" --stem "题干……"            # 一行命令
+```
+
+会在 `questions/<维度>/` 下生成编号正确的模板文件。
+
+**方式二：手写**
+
 在 `questions/<维度>/` 下新建一个 `.md` 文件：
 
 ```markdown
